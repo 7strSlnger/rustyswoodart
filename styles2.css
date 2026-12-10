@@ -7,10 +7,10 @@
   --forest-hi:    #4a8a38;
 
   /* Creams & parchment */
-  --cream-lt:     #faf4e2;
-  --cream-mid:    #f2e6c8;
-  --cream-dk:     #e4d4a4;
-  --parch:        #d5c48a;
+  --cream-lt:     #fdf9f0;
+  --cream-mid:    #f5f0dc;
+  --cream-dk:     #ece4c8;
+  --parch:        #d8ccaa;
 
   /* Wood browns */
   --wood-lt:      #8a5028;
@@ -382,7 +382,7 @@ body::before {
 
 .card {
   position: relative;
-  background: #fff9ee;
+  background: #fdfaf3;
   border: 1px solid var(--bdr-brown);
   border-radius: 3px;
   overflow: hidden;
